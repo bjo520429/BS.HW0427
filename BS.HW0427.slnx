@@ -2,4 +2,5 @@
   <Project Path="FarmerGame/FarmerGame001.csproj" />
   <Project Path="Hw01/Hw01.csproj" Id="644cfc75-2e72-4891-af59-6dbd34620b08" />
   <Project Path="Hw02/Hw02.csproj" Id="78ebabcd-eda6-44f4-96d8-d9fda0f05c9d" />
+  <Project Path="Hw03/Hw03.csproj" Id="14873ab9-9d21-46fc-8f16-1642243718fa" />
 </Solution>
