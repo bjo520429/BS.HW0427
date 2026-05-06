@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="FarmerGame/FarmerGame001.csproj" />
   <Project Path="Hw01/Hw01.csproj" Id="644cfc75-2e72-4891-af59-6dbd34620b08" />
+  <Project Path="Hw02/Hw02.csproj" Id="78ebabcd-eda6-44f4-96d8-d9fda0f05c9d" />
 </Solution>
